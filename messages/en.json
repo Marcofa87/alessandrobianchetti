@@ -67,5 +67,124 @@
     "success": "Success!",
     "formsubmission": "Your form has been successfully submitted. You will be contacted as soon as possible.",
     "home": "Go back to Home"
+  },
+  "Footer": {
+    "cookiePolicy": "Cookie Policy"
+  },
+  "CookieBanner": {
+    "title": "We respect your privacy",
+    "description": "We use cookies to ensure the proper functioning of the website and, with your consent, to analyse its usage and for marketing purposes. You can accept all cookies, reject them or customise your choices. You can change your preferences at any time. For more information read our",
+    "policyLink": "Cookie Policy",
+    "acceptAll": "Accept all",
+    "rejectAll": "Reject all",
+    "customize": "Customise",
+    "savePreferences": "Save preferences",
+    "close": "Close",
+    "alwaysActive": "Always active",
+    "manageButton": "Manage cookies",
+    "categories": {
+      "necessary": {
+        "title": "Necessary",
+        "description": "Cookies essential for the website to function and to store your preferences (e.g. language and cookie consent). They do not require consent."
+      },
+      "statistics": {
+        "title": "Statistics",
+        "description": "They help us understand how visitors interact with the website by collecting information in an aggregated and anonymous form (Google Analytics)."
+      },
+      "marketing": {
+        "title": "Marketing",
+        "description": "Used to track visitors across websites and display relevant, personalised ads."
+      }
+    }
+  },
+  "CookiePolicy": {
+    "title": "Cookie Policy",
+    "lastUpdated": "Last updated: June 2026",
+    "intro": {
+      "title": "Introduction",
+      "body": "This Cookie Policy describes how this website uses cookies and similar technologies, in compliance with the General Data Protection Regulation (GDPR - EU Reg. 2016/679) and the ePrivacy Directive. The website does not set non-necessary cookies before obtaining your explicit consent."
+    },
+    "what": {
+      "title": "What cookies are",
+      "body": "Cookies are small text files that websites store on the user's device while browsing. They may contain a unique identifier which, under the GDPR, is considered personal data. They are used to make the website work, remember preferences and, with your consent, for statistics and marketing."
+    },
+    "legalBasis": {
+      "title": "Legal basis for processing",
+      "body": "Necessary technical cookies are based on the legitimate interest in ensuring the website works. All other cookies (statistics and marketing) are set exclusively on the basis of your freely given, specific, informed and unambiguous consent, provided through the banner. Consent can be withdrawn or changed at any time, as easily as it was given."
+    },
+    "categories": {
+      "title": "Categories of cookies used",
+      "necessary": {
+        "title": "Necessary cookies",
+        "body": "Essential for the website to function properly and to store your choices (language, cookie consent). They do not require consent and cannot be disabled."
+      },
+      "statistics": {
+        "title": "Statistics cookies",
+        "body": "They collect aggregated and anonymous information about how users use the website, helping us improve it. They are only activated after consent."
+      },
+      "marketing": {
+        "title": "Marketing cookies",
+        "body": "Used to track users and display relevant ads. They are only activated after explicit consent."
+      }
+    },
+    "table": {
+      "title": "List of cookies",
+      "headers": {
+        "name": "Name",
+        "provider": "Provider",
+        "purpose": "Purpose",
+        "duration": "Duration",
+        "type": "Type"
+      },
+      "rows": [
+        {
+          "name": "NEXT_LOCALE",
+          "provider": "This website",
+          "purpose": "Stores the language selected by the user",
+          "duration": "1 year",
+          "type": "Necessary (HTTP)"
+        },
+        {
+          "name": "cookie_consent",
+          "provider": "This website",
+          "purpose": "Stores the user's cookie consent preferences",
+          "duration": "12 months",
+          "type": "Necessary (HTTP)"
+        },
+        {
+          "name": "_ga, _ga_*",
+          "provider": "Google LLC",
+          "purpose": "Usage statistics and user distinction (Google Analytics)",
+          "duration": "Up to 24 months",
+          "type": "Statistics (HTTP)"
+        }
+      ]
+    },
+    "thirdParties": {
+      "title": "Third-party cookies",
+      "body": "Some cookies are set by third parties, in particular Google (Google Analytics), which may also process data outside the European Union under appropriate safeguards. Even though the cookies come from third parties, the responsibility for compliance remains with the website owner. For more information see Google's privacy policy."
+    },
+    "rights": {
+      "title": "Your rights",
+      "body": "As a data subject you have the right to:",
+      "items": [
+        "access your personal data and obtain a copy of it;",
+        "request the rectification of inaccurate data;",
+        "request the erasure of data (right to be forgotten);",
+        "request the restriction of processing;",
+        "object to processing and withdraw consent at any time;",
+        "request data portability;",
+        "lodge a complaint with the supervisory authority."
+      ]
+    },
+    "manage": {
+      "title": "Manage your consent",
+      "body": "You can change or withdraw your cookie preferences at any time, as easily as you gave them. You can also delete cookies already installed through your browser settings.",
+      "button": "Manage cookie preferences"
+    },
+    "contact": {
+      "title": "Contact",
+      "body": "For any request regarding the processing of personal data and cookies you can contact the data controller through the Contacts page of the website."
+    }
   }
 }

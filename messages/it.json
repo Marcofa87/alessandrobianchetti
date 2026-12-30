@@ -67,5 +67,124 @@
     "success": "Successo!",
     "formsubmission": "Il tuo form è stato inviato con successo. Verrai contattato il prima possibile",
     "home": "Torna alla home"
+  },
+  "Footer": {
+    "cookiePolicy": "Cookie Policy"
+  },
+  "CookieBanner": {
+    "title": "Rispettiamo la tua privacy",
+    "description": "Utilizziamo i cookie per garantire il corretto funzionamento del sito e, previo tuo consenso, per analizzarne l'utilizzo e per finalità di marketing. Puoi accettare tutti i cookie, rifiutarli o personalizzare le tue scelte. Puoi modificare le tue preferenze in qualsiasi momento. Per maggiori informazioni leggi la nostra",
+    "policyLink": "Cookie Policy",
+    "acceptAll": "Accetta tutti",
+    "rejectAll": "Rifiuta tutti",
+    "customize": "Personalizza",
+    "savePreferences": "Salva preferenze",
+    "close": "Chiudi",
+    "alwaysActive": "Sempre attivi",
+    "manageButton": "Gestisci i cookie",
+    "categories": {
+      "necessary": {
+        "title": "Necessari",
+        "description": "Cookie indispensabili per il funzionamento del sito e per memorizzare le tue preferenze (ad esempio la lingua e il consenso ai cookie). Non richiedono consenso."
+      },
+      "statistics": {
+        "title": "Statistici",
+        "description": "Ci aiutano a capire come i visitatori interagiscono con il sito raccogliendo informazioni in forma aggregata e anonima (Google Analytics)."
+      },
+      "marketing": {
+        "title": "Marketing",
+        "description": "Utilizzati per tracciare i visitatori sui siti web e mostrare annunci pertinenti e personalizzati."
+      }
+    }
+  },
+  "CookiePolicy": {
+    "title": "Cookie Policy",
+    "lastUpdated": "Ultimo aggiornamento: giugno 2026",
+    "intro": {
+      "title": "Introduzione",
+      "body": "La presente Cookie Policy descrive come questo sito utilizza i cookie e tecnologie simili, in conformità al Regolamento Generale sulla Protezione dei Dati (GDPR - Reg. UE 2016/679) e alla Direttiva ePrivacy. Il sito non installa cookie non necessari prima di aver ottenuto il tuo consenso esplicito."
+    },
+    "what": {
+      "title": "Cosa sono i cookie",
+      "body": "I cookie sono piccoli file di testo che i siti web salvano sul dispositivo dell'utente durante la navigazione. Possono contenere un identificatore univoco che, secondo il GDPR, è considerato dato personale. Vengono utilizzati per far funzionare il sito, ricordare le preferenze e, con il tuo consenso, per statistiche e marketing."
+    },
+    "legalBasis": {
+      "title": "Base giuridica del trattamento",
+      "body": "I cookie tecnici necessari si basano sul legittimo interesse a garantire il funzionamento del sito. Tutti gli altri cookie (statistici e di marketing) vengono installati esclusivamente sulla base del tuo consenso libero, specifico, informato e inequivocabile, espresso tramite il banner. Il consenso può essere revocato o modificato in qualsiasi momento con la stessa facilità con cui è stato prestato."
+    },
+    "categories": {
+      "title": "Categorie di cookie utilizzati",
+      "necessary": {
+        "title": "Cookie necessari",
+        "body": "Indispensabili per il corretto funzionamento del sito e per memorizzare le tue scelte (lingua, consenso ai cookie). Non richiedono consenso e non possono essere disattivati."
+      },
+      "statistics": {
+        "title": "Cookie statistici",
+        "body": "Raccolgono informazioni in forma aggregata e anonima su come gli utenti utilizzano il sito, aiutandoci a migliorarlo. Vengono attivati solo previo consenso."
+      },
+      "marketing": {
+        "title": "Cookie di marketing",
+        "body": "Utilizzati per tracciare gli utenti e mostrare annunci pertinenti. Vengono attivati solo previo consenso esplicito."
+      }
+    },
+    "table": {
+      "title": "Elenco dei cookie",
+      "headers": {
+        "name": "Nome",
+        "provider": "Fornitore",
+        "purpose": "Finalità",
+        "duration": "Durata",
+        "type": "Tipo"
+      },
+      "rows": [
+        {
+          "name": "NEXT_LOCALE",
+          "provider": "Questo sito",
+          "purpose": "Memorizza la lingua selezionata dall'utente",
+          "duration": "1 anno",
+          "type": "Necessario (HTTP)"
+        },
+        {
+          "name": "cookie_consent",
+          "provider": "Questo sito",
+          "purpose": "Memorizza le preferenze di consenso ai cookie dell'utente",
+          "duration": "12 mesi",
+          "type": "Necessario (HTTP)"
+        },
+        {
+          "name": "_ga, _ga_*",
+          "provider": "Google LLC",
+          "purpose": "Statistiche di utilizzo e distinzione degli utenti (Google Analytics)",
+          "duration": "Fino a 24 mesi",
+          "type": "Statistico (HTTP)"
+        }
+      ]
+    },
+    "thirdParties": {
+      "title": "Cookie di terze parti",
+      "body": "Alcuni cookie sono installati da terze parti, in particolare Google (Google Analytics), che possono trattare i dati anche al di fuori dell'Unione Europea nel rispetto di adeguate garanzie. Anche se i cookie provengono da terze parti, la responsabilità della conformità resta del titolare del sito. Per maggiori informazioni consulta la privacy policy di Google."
+    },
+    "rights": {
+      "title": "I tuoi diritti",
+      "body": "In qualità di interessato hai il diritto di:",
+      "items": [
+        "accedere ai tuoi dati personali e ottenerne una copia;",
+        "richiedere la rettifica dei dati inesatti;",
+        "richiedere la cancellazione dei dati (diritto all'oblio);",
+        "richiedere la limitazione del trattamento;",
+        "opporti al trattamento e revocare il consenso in qualsiasi momento;",
+        "richiedere la portabilità dei dati;",
+        "proporre reclamo all'autorità di controllo (Garante per la Protezione dei Dati Personali)."
+      ]
+    },
+    "manage": {
+      "title": "Gestire il consenso",
+      "body": "Puoi modificare o revocare in qualsiasi momento le tue preferenze sui cookie, con la stessa facilità con cui le hai fornite. Puoi inoltre eliminare i cookie già installati dalle impostazioni del tuo browser.",
+      "button": "Gestisci le preferenze cookie"
+    },
+    "contact": {
+      "title": "Contatti",
+      "body": "Per qualsiasi richiesta relativa al trattamento dei dati personali e ai cookie puoi contattare il titolare del trattamento tramite la pagina Contatti del sito."
+    }
   }
 }

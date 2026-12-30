@@ -8,12 +8,14 @@ import Navbar from "./ui/navbar/Navbar";
 import Footer from "./ui/footer/Footer";
 /* import { Analytics } from "@vercel/analytics/react"; */
 import { LanguageProvider } from "./context/LanguageProvider";
+import { CookieConsentProvider } from "./context/CookieConsentProvider";
+import CookieBanner from "./ui/cookies/CookieBanner";
 import {
   Locale,
   locales,
   defaultLocale,
 } from "@/components/../messages/i18n/config";
-/* import GoogleAnalytics from "./analytics/GoogleAnalytics"; */
+import GoogleAnalytics from "./analytics/GoogleAnalytics";
 
 export const metadata: Metadata = {
   title: "Alessandro Bianchetti Personal Trainer",
@@ -68,19 +70,22 @@ export default async function RootLayout({
   return (
     <NextIntlClientProvider messages={messages}>
       <LanguageProvider initialLocale={locale}>
-        <html lang={locale}>
-          <body className={`${roboto.className} antialiased m-auto`}>
-            {/* <GoogleAnalytics /> */}
-            {/*  <Analytics /> */}
-            <header>
-              <nav>
-                <Navbar />
-              </nav>
-            </header>
-            <main className="mt-12 min-h-screen">{children}</main>
-            <Footer />
-          </body>
-        </html>
+        <CookieConsentProvider>
+          <html lang={locale}>
+            <body className={`${roboto.className} antialiased m-auto`}>
+              <GoogleAnalytics />
+              {/*  <Analytics /> */}
+              <header>
+                <nav>
+                  <Navbar />
+                </nav>
+              </header>
+              <main className="mt-12 min-h-screen">{children}</main>
+              <Footer />
+              <CookieBanner />
+            </body>
+          </html>
+        </CookieConsentProvider>
       </LanguageProvider>
     </NextIntlClientProvider>
   );
