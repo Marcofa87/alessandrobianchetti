@@ -6,7 +6,7 @@ import { roboto } from "./ui/fonts";
 import "./styles/globals.css";
 import Navbar from "./ui/navbar/Navbar";
 import Footer from "./ui/footer/Footer";
-/* import { Analytics } from "@vercel/analytics/react"; */
+import { Analytics } from "@vercel/analytics/react";
 import { LanguageProvider } from "./context/LanguageProvider";
 import { CookieConsentProvider } from "./context/CookieConsentProvider";
 import CookieBanner from "./ui/cookies/CookieBanner";
@@ -74,7 +74,7 @@ export default async function RootLayout({
           <html lang={locale}>
             <body className={`${roboto.className} antialiased m-auto`}>
               <GoogleAnalytics />
-              {/*  <Analytics /> */}
+              <Analytics />
               <header>
                 <nav>
                   <Navbar />
